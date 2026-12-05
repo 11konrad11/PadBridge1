@@ -1,0 +1,22 @@
+name: PadBridge
+options:
+  bundleIdPrefix: pl.padbridge
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  PadBridge:
+    type: application
+    platform: iOS
+    sources:
+      - PadBridge
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: pl.padbridge.ios
+        PRODUCT_NAME: PadBridge
+        INFOPLIST_KEY_GCSupportsControllerUserInteraction: YES
+        INFOPLIST_KEY_GCSupportedGameControllers: "[ExtendedGamepad]"
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "PadBridge wysyła dane kontrolera do komputera w sieci lokalnej."
+        INFOPLIST_KEY_UIBackgroundModes: ""
+        SWIFT_VERSION: 5.0
+        IPHONEOS_DEPLOYMENT_TARGET: 17.0
+        TARGETED_DEVICE_FAMILY: "1,2"
